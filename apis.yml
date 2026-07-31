@@ -1,8 +1,25 @@
 aid: moneyview
+accessModel:
+  pricing: unknown
+  onboarding: unknown
+  trial: false
+  try_now: false
+  public: false
+  label: Unknown
+  confidence: low
+  source: []
+  generated: '2026-07-22'
+  method: derived
+image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/moneyview.png
 name: Moneyview
-description: 'Moneyview is a company surfaced as a portfolio company of ribbit-capital and added to the
-  API Evangelist network as a stub for enrichment. Sector: fintech. This profile is a lead awaiting the
-  enrichment pipeline.'
+description: 'Moneyview is an India-based digital financial services platform and consumer fintech app
+  offering instant personal loans (up to 10 lakh), home loans, loan against property, credit cards, credit
+  score checks, insurance, digital gold investment, UPI payments, EMI calculators, and personal-finance
+  tools. It operates an RBI-guideline-compliant, paperless lending experience via web and mobile apps for
+  Indian consumers. As of this enrichment pass the company publishes no public developer API surface, SDKs,
+  developer portal, or OpenAPI: no developer/docs/api subdomain resolves and /.well-known/ discovery paths
+  are blocked. It does publish a site-level llms.txt describing its consumer products. Backed by Ribbit
+  Capital; surfaced to the API Evangelist network as a portfolio lead.'
 url: https://raw.githubusercontent.com/api-evangelist/moneyview/refs/heads/main/apis.yml
 x-type: company
 x-source: vc-portfolio
@@ -12,10 +29,18 @@ x-tier: stub
 x-tier-reason: portfolio-lead
 specificationVersion: '0.20'
 created: '2026-07-17'
-modified: '2026-07-17'
+modified: '2026-07-20'
 tags:
 - Company
 - Fintech
+- Lending
+- Personal Loans
+- Credit Cards
+- Credit Score
+- UPI
+- Insurance
+- India
+- Digital Lending
 apis: []
 maintainers:
 - FN: Kin Lane
@@ -23,5 +48,15 @@ maintainers:
 - FN: APIs.json
   email: info@apis.io
 common:
+- type: DomainSecurity
+  url: security/moneyview-domain-security.yml
+- type: LLMsTxt
+  name: Moneyview llms.txt
+  url: llms/moneyview-llms.txt
 - type: Website
   url: https://moneyview.in
+x-enrichment:
+  date: '2026-07-20'
+  status: enriched
+  artifacts_added: 2
+  pass: local-v1
